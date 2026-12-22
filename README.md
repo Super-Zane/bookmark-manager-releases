@@ -42,6 +42,12 @@ On your device. If you enable cloud backup, snapshots go directly to storage you
 **Is it free or open source?**
 Free during beta. It is a commercial product, not open source; this repository contains documentation and release notes only.
 
+## Guides
+
+- [How to sync bookmarks between Safari and Chrome on Mac](docs/how-to-sync-bookmarks-safari-chrome-mac.md)
+- [How to remove duplicate bookmarks on Mac](docs/how-to-remove-duplicate-bookmarks-mac.md)
+- [How to merge bookmarks from multiple browsers](docs/how-to-merge-bookmarks-from-multiple-browsers.md)
+
 ---
 
 © SuperZane. All rights reserved. This repository does not contain source code.
