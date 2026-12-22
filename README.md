@@ -1,6 +1,6 @@
-# Bookmark Manager for Mac — Sync Bookmarks Across 15 Browsers
+# Bookmark Manager — Sync Bookmarks Across 15 Browsers
 
-**Bookmark Manager by SuperZane** is a native macOS bookmark manager with **two-way bookmark sync across 15 browsers**: Safari, Google Chrome, Microsoft Edge, Firefox, Brave, Arc, Dia, Vivaldi, Opera, Opera GX, Zen Browser, Chromium, Chrome Canary, LibreWolf, and Floorp.
+**Bookmark Manager by SuperZane** keeps your bookmarks in **two-way sync across 15 browsers**: Safari, Google Chrome, Microsoft Edge, Firefox, Brave, Arc, Dia, Vivaldi, Opera, Opera GX, Zen Browser, Chromium, Chrome Canary, LibreWolf, and Floorp. Currently available for macOS, with more platforms planned.
 
 🌐 Website: https://bookmark.superzane.top
 ⬇️ Download: https://bookmark.superzane.top/download
