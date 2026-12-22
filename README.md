@@ -1,6 +1,6 @@
 # Bookmark Manager — Sync Bookmarks Across 15 Browsers
 
-**Bookmark Manager by SuperZane** keeps your bookmarks in **two-way sync across 15 browsers**: Safari, Google Chrome, Microsoft Edge, Firefox, Brave, Arc, Dia, Vivaldi, Opera, Opera GX, Zen Browser, Chromium, Chrome Canary, LibreWolf, and Floorp. Currently available for macOS, with more platforms planned.
+**Bookmark Manager by SuperZane** keeps your bookmarks in **two-way sync across 15 browsers**: Safari, Google Chrome, Microsoft Edge, Firefox, Brave, Arc, Dia, Vivaldi, Opera, Opera GX, Zen Browser, Chromium, Chrome Canary, LibreWolf, and Floorp. Available for macOS, Windows x64, Android (preview), and as Chrome, Chromium and Firefox extensions.
 
 🌐 Website: https://bookmark.superzane.top
 ⬇️ Download: https://bookmark.superzane.top/download
@@ -41,6 +41,12 @@ On your device. If you enable cloud backup, snapshots go directly to storage you
 
 **Is it free or open source?**
 Free during beta. It is a commercial product, not open source; this repository contains documentation and release notes only.
+
+## Latest release — v2.5.0
+
+Download the macOS installer, Windows app, Android preview, and browser extensions from the [v2.5.0 release](https://github.com/Super-Zane/bookmark-manager-releases/releases/tag/v2.5.0). The website always resolves the latest release automatically at https://bookmark.superzane.top/download.
+
+If Safari bookmarks do not appear on your iPhone or iPad, follow the [Safari iCloud sync repair guide](https://bookmark.superzane.top/help?lang=en#safari-sync-fix). It covers checking the same Apple Account and Safari iCloud setting, restarting Safari and your devices, avoiding Delete when a merge prompt appears, and refreshing Full Disk Access after updating Bookmark Manager.
 
 ## Guides
 
