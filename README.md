@@ -42,9 +42,9 @@ On your device. If you enable cloud backup, snapshots go directly to storage you
 **Is it free or open source?**
 Free during beta. It is a commercial product, not open source; this repository contains documentation and release notes only.
 
-## Latest release — v2.5.0
+## Latest release — v2.6.0
 
-Download the macOS installer, Windows app, Android preview, and browser extensions from the [v2.5.0 release](https://github.com/Super-Zane/bookmark-manager-releases/releases/tag/v2.5.0). The website always resolves the latest release automatically at https://bookmark.superzane.top/download.
+Download the macOS installer, Windows app, Android preview, and browser extensions from the [v2.6.0 release](https://github.com/Super-Zane/bookmark-manager-releases/releases/tag/v2.6.0). The website always resolves the latest release automatically at https://bookmark.superzane.top/download.
 
 If Safari bookmarks do not appear on your iPhone or iPad, follow the [Safari iCloud sync repair guide](https://bookmark.superzane.top/help?lang=en#safari-sync-fix). It covers checking the same Apple Account and Safari iCloud setting, restarting Safari and your devices, avoiding Delete when a merge prompt appears, and refreshing Full Disk Access after updating Bookmark Manager.
 
