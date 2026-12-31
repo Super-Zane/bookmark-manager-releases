@@ -16,7 +16,7 @@ SuperMark Manager keeps every browser in two-way sync automatically:
 - **Local deduplication** — duplicate URLs and empty folders are detected and cleaned on your Mac, while your folder tree is preserved.
 - **Bring your own cloud backup** — snapshots go to iCloud Drive, Google Drive, a custom folder, or your own private GitHub Gist. You choose the storage.
 - **Visual bookmark studio** — search, edit, and organize your whole bookmark library in a native SwiftUI macOS app, then push changes to every browser.
-- **Official Chrome extension** — syncs locally with the macOS app via Chrome Native Messaging; only the last sync timestamp and summary are stored in `chrome.storage.local`.
+- **Official Chrome extension** — syncs locally with the macOS app via Chrome Native Messaging; sync status and recovery copies are stored locally in the browser.
 - **12 interface languages** and Light/Dark mode.
 - **Account security** — Google/GitHub sign-in, TOTP 2FA, WebAuthn Passkeys, up to 10 authorized devices.
 
@@ -44,7 +44,7 @@ Free during beta. It is a commercial product, not open source; this repository c
 
 ## Latest release
 
-Download the macOS installer, Windows app, Android preview, and browser extensions from the [latest release](https://github.com/Super-Zane/bookmark-manager-releases/releases/latest). The website always resolves the latest release automatically at https://bookmark.superzane.top/download.
+Download the macOS installer, Windows app and Chromium extension from the [latest release](https://github.com/Super-Zane/supermark-manager-releases/releases/latest). The website always resolves the latest release automatically at https://bookmark.superzane.top/download.
 
 If Safari bookmarks do not appear on your iPhone or iPad, follow the [Safari iCloud sync repair guide](https://bookmark.superzane.top/help?lang=en#safari-sync-fix). It covers checking the same Apple Account and Safari iCloud setting, restarting Safari and your devices, avoiding Delete when a merge prompt appears, and refreshing Full Disk Access after updating SuperMark Manager.
 
