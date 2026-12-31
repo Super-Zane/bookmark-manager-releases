@@ -4,7 +4,7 @@ Switching browsers â€” or using Safari, Chrome, Arc, and Firefox side by side â€
 
 ## A cleaner approach
 
-[Bookmark Manager by SuperZane](https://bookmark.superzane.top) merges and keeps bookmarks in **two-way sync across 15 browsers** on macOS: Safari, Google Chrome, Microsoft Edge, Firefox, Brave, Arc, Dia, Vivaldi, Opera, Opera GX, Zen Browser, Chromium, Chrome Canary, LibreWolf, and Floorp.
+[SuperMark Manager](https://bookmark.superzane.top) merges and keeps bookmarks in **two-way sync across 15 browsers** on macOS: Safari, Google Chrome, Microsoft Edge, Firefox, Brave, Arc, Dia, Vivaldi, Opera, Opera GX, Zen Browser, Chromium, Chrome Canary, LibreWolf, and Floorp.
 
 How it helps with merging:
 - **Local deduplication**: duplicate URLs and empty folders from merged libraries are detected and cleaned on your Mac, folder tree preserved

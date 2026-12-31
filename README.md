@@ -1,16 +1,16 @@
-# Bookmark Manager — Sync Bookmarks Across 15 Browsers
+# SuperMark Manager - Bookmark Manager by SuperZane
 
-**Bookmark Manager by SuperZane** keeps your bookmarks in **two-way sync across 15 browsers**: Safari, Google Chrome, Microsoft Edge, Firefox, Brave, Arc, Dia, Vivaldi, Opera, Opera GX, Zen Browser, Chromium, Chrome Canary, LibreWolf, and Floorp. Available for macOS, Windows x64, Android (preview), and as Chrome, Chromium and Firefox extensions.
+**SuperMark Manager** by SuperZane keeps your bookmarks in **two-way sync across 15 browsers**: Safari, Google Chrome, Microsoft Edge, Firefox, Brave, Arc, Dia, Vivaldi, Opera, Opera GX, Zen Browser, Chromium, Chrome Canary, LibreWolf, and Floorp. Available for macOS, Windows x64, Android (preview), and as Chrome, Chromium and Firefox extensions.
 
 🌐 Website: https://bookmark.superzane.top
 ⬇️ Download: https://bookmark.superzane.top/download
 🔒 Privacy policy: https://bookmark.superzane.top/privacy
 
-## Why Bookmark Manager?
+## Why SuperMark Manager?
 
 If you use Safari, Chrome, Arc, and Firefox on the same Mac, your bookmarks live in four separate silos. Exporting and importing HTML files only gives you a stale snapshot, and duplicates pile up.
 
-Bookmark Manager keeps every browser in two-way sync automatically:
+SuperMark Manager keeps every browser in two-way sync automatically:
 
 - **Two-way sync across 15 browsers** — add a bookmark in Safari, it appears in Chrome, Arc, and Firefox; delete it anywhere, it is removed everywhere.
 - **Local deduplication** — duplicate URLs and empty folders are detected and cleaned on your Mac, while your folder tree is preserved.
@@ -26,7 +26,7 @@ Local-first by design: bookmark processing happens on your device. Bookmarks and
 
 ## Pricing
 
-Free to use during the beta. Bookmark Manager is a commercial product, not open source: a paid license will be required after the official launch, and pricing will be announced at launch.
+Free to use during the beta. SuperMark Manager is a commercial product, not open source: a paid license will be required after the official launch, and pricing will be announced at launch.
 
 ## FAQ
 
@@ -46,7 +46,7 @@ Free during beta. It is a commercial product, not open source; this repository c
 
 Download the macOS installer, Windows app, Android preview, and browser extensions from the [latest release](https://github.com/Super-Zane/bookmark-manager-releases/releases/latest). The website always resolves the latest release automatically at https://bookmark.superzane.top/download.
 
-If Safari bookmarks do not appear on your iPhone or iPad, follow the [Safari iCloud sync repair guide](https://bookmark.superzane.top/help?lang=en#safari-sync-fix). It covers checking the same Apple Account and Safari iCloud setting, restarting Safari and your devices, avoiding Delete when a merge prompt appears, and refreshing Full Disk Access after updating Bookmark Manager.
+If Safari bookmarks do not appear on your iPhone or iPad, follow the [Safari iCloud sync repair guide](https://bookmark.superzane.top/help?lang=en#safari-sync-fix). It covers checking the same Apple Account and Safari iCloud setting, restarting Safari and your devices, avoiding Delete when a merge prompt appears, and refreshing Full Disk Access after updating SuperMark Manager.
 
 ## Guides
 
